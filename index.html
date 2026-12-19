@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080818">
+  <title>Mi Galaxia de Recuerdos</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script src="script.js" defer></script>
+<link rel="stylesheet" href="universo.css"><script defer src="universo.js"></script></head>
+<body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="hoja" x2="1" y2=".6"><stop stop-color="#153d42"/><stop offset=".5" stop-color="#508279"/><stop offset=".53" stop-color="#8aab87"/><stop offset="1" stop-color="#d1cea1"/></linearGradient>
+          <linearGradient id="seda" x2=".3" y2="1"><stop stop-color="#fffdf5"/><stop offset=".38" stop-color="#fff4e2"/><stop offset=".72" stop-color="#efbdb6"/><stop offset="1" stop-color="#c77680"/></linearGradient>
+          <linearGradient id="rosa" x2=".96" y2=".35"><stop stop-color="#983956"/><stop offset=".46" stop-color="#ed8192"/><stop offset=".93" stop-color="#ffc5b6"/><stop offset="1" stop-color="#fff2d7"/></linearGradient>
+          <g id="petalo">
+            <path d="M0 0 C-23 -21 -5 -34 -10 -49 C-4 -44 10 -43 12 -28 Q15 -15 0 0" fill="url(#seda)" stroke="#dfa798" stroke-width=".55"/>
+            <path d="M0 0 Q-5 -16 -5 -40 Q-2 -21 2 -9" fill="#fffdfa" opacity=".8"/>
+            <path d="M-3 -8 Q-12 -22 -6 -36 M2 -5 Q12 -21 4 -32" fill="none" stroke="#aa6467" opacity=".45" stroke-width=".65"/>
+            <path d="M-6 -16h.3m10 -5h.5m-2 6h.5m-9 -7h.4m10 10h.3m-2 -14h.3" stroke="#a64a57" stroke-linecap="round" stroke-width="1.35"/>
+          </g>
+          <g id="lirio"><use href="#petalo" transform="rotate(0) scale(1)"/><use href="#petalo" transform="rotate(118) scale(1.05)"/><use href="#petalo" transform="rotate(238) scale(0.93)"/><use href="#petalo" transform="rotate(58) scale(1.1)"/><use href="#petalo" transform="rotate(179) scale(1)"/><use href="#petalo" transform="rotate(302) scale(0.95)"/><g transform="rotate(4)"><path d="M0 0Q5 -7 4 -14" fill="none" stroke="#fbe2a1" stroke-width="1.4"/><ellipse cx="4" cy="-14" rx="1.6" ry="3.3" fill="#9e4e20"/></g><g transform="rotate(71)"><path d="M0 0Q5 -7 4 -14" fill="none" stroke="#fbe2a1" stroke-width="1.4"/><ellipse cx="4" cy="-14" rx="1.6" ry="3.3" fill="#9e4e20"/></g><g transform="rotate(127)"><path d="M0 0Q5 -7 4 -14" fill="none" stroke="#fbe2a1" stroke-width="1.4"/><ellipse cx="4" cy="-14" rx="1.6" ry="3.3" fill="#9e4e20"/></g><g transform="rotate(183)"><path d="M0 0Q5 -7 4 -14" fill="none" stroke="#fbe2a1" stroke-width="1.4"/><ellipse cx="4" cy="-14" rx="1.6" ry="3.3" fill="#9e4e20"/></g><g transform="rotate(241)"><path d="M0 0Q5 -7 4 -14" fill="none" stroke="#fbe2a1" stroke-width="1.4"/><ellipse cx="4" cy="-14" rx="1.6" ry="3.3" fill="#9e4e20"/></g><g transform="rotate(290)"><path d="M0 0Q5 -7 4 -14" fill="none" stroke="#fbe2a1" stroke-width="1.4"/><ellipse cx="4" cy="-14" rx="1.6" ry="3.3" fill="#9e4e20"/></g><circle r="3" fill="#edbc5c"/></g>
+          <g id="tulipan">
+            <path d="M0 0 Q-29 -4 -19 -48 L-12 -42 Q-4 -57 8 -53 L14 -43 L22 -47 Q27 -6 0 0" fill="#af3457"/>
+            <path d="M0 0 Q-15 -30 -7 -52 Q13 -51 14 -19Z" fill="url(#rosa)"/>
+            <path d="M0 0 Q-28 -2 -21 -50 Q2 -35 7 -9Z" fill="url(#rosa)"/>
+            <path d="M0 0 Q-11 -26 21 -49 Q28 -6 0 0" fill="url(#rosa)"/>
+            <path d="M-2 -4 Q-6 -27 21 -49 M4 -7 Q17 -27 18 -42 M-8 -6 Q-21 -27 -19 -46" stroke="#ffdbbe" stroke-width=".9" opacity=".7" fill="none"/>
+          </g>
+          <g id="ramo">
+            <path d="M157 216 Q43 166 41 63 M159 217 Q54 151 95 80 M160 218 Q74 218 27 160" stroke="#698475" stroke-width="3" fill="none"/>
+            <path fill="url(#hoja)" d="M140 206 Q43 178 9 77 Q54 111 140 206 M129 196 Q71 108 136 60 Q90 139 129 196 M79 150 Q41 95 71 13 Q66 73 79 150 M132 211 Q42 225 6 184 Q67 200 132 211 M138 206 Q105 153 154 126 Q122 171 138 206 M85 186 Q31 171 12 127 Q68 161 85 186"/>
+            <path d="M89 171 Q25 108 27 35 M77 177 Q30 187 9 153 M130 204 Q168 171 151 99" stroke="#d4b47f" stroke-width="1.4" fill="none"/>
+            <g fill="#f1d0a3"><ellipse cx="27" cy="35" rx="2.4" ry="4.1" transform="rotate(-28 27 35)"/><ellipse cx="30" cy="50" rx="2.4" ry="4.1" transform="rotate(-28 30 50)"/><ellipse cx="34" cy="62" rx="2.4" ry="4.1" transform="rotate(-28 34 62)"/><ellipse cx="38" cy="75" rx="2.4" ry="4.1" transform="rotate(-28 38 75)"/><ellipse cx="9" cy="153" rx="2.4" ry="4.1" transform="rotate(-28 9 153)"/><ellipse cx="16" cy="162" rx="2.4" ry="4.1" transform="rotate(-28 16 162)"/><ellipse cx="23" cy="168" rx="2.4" ry="4.1" transform="rotate(-28 23 168)"/><ellipse cx="151" cy="99" rx="2.4" ry="4.1" transform="rotate(-28 151 99)"/><ellipse cx="154" cy="110" rx="2.4" ry="4.1" transform="rotate(-28 154 110)"/><ellipse cx="155" cy="120" rx="2.4" ry="4.1" transform="rotate(-28 155 120)"/><ellipse cx="155" cy="131" rx="2.4" ry="4.1" transform="rotate(-28 155 131)"/></g>
+            <use href="#tulipan" transform="translate(49 80) rotate(-24) scale(.89)"/>
+            <use href="#tulipan" transform="translate(93 92) rotate(14) scale(1.14)"/>
+            <use href="#tulipan" transform="translate(44 173) rotate(-52) scale(.76)"/>
+            <use href="#lirio" transform="translate(77 131) rotate(-10) scale(1.09)"/>
+            <use href="#lirio" transform="translate(119 184) rotate(21) scale(.8)"/>
+          </g>
+        </defs>
+      </svg>
+<section id="intro">
+  <div class="saturno"></div><div class="orbita"></div>
+  <div class="bienvenida">
+    <div class="emblema">✧</div>
+    <h2>Mi Galaxia de<br><em>Recuerdos</em></h2>
+    <p id="poema">Entre tantas estrellas y tantos caminos, qué suerte haber coincidido contigo.</p>
+    <button class="principal" id="entrar">✦　Entrar a nuestro universo</button>
+    <label><input id="conMusica" type="checkbox" checked> Entrar con música</label><button id="seleccionInicial">Seleccionar MP3 local</button><input hidden id="entradaMP3" type="file" accept="audio/*">
+  </div>
+</section>
+<div id="viaje" hidden></div>
+<dialog id="atlas">
+  <form method="dialog"><button aria-label="Cerrar panel">×</button></form>
+  <button id="menu" hidden>Explorar</button>
+  <div id="contenido"></div>
+</dialog>
+<div id="cielo" aria-hidden="true"><i></i><i></i><i></i></div>
+
+  <canvas id="espacio" aria-hidden="true"></canvas>
+  <div id="resultado" role="status" hidden></div>
+  <div class="velo" aria-hidden="true"></div>
+  <header class="titulo">
+    <button id="importar" class="marca" title="Elegir fotos para esta sesión" aria-label="Elegir fotos para esta sesión"><span class="planeta" aria-hidden="true"></span><span><b id="totalFotos">104</b> recuerdos</span><span class="mas">＋</span></button>
+    <input id="fotosLocales" type="file" accept="image/*" multiple hidden>
+    <div class="encabezado">
+      <h1>Mi Galaxia de <em>Recuerdos</em></h1>
+      <p>Cada foto es una estrella en mi universo.</p>
+    </div>
+    <div class="esquina">
+      <button id="sonido" aria-haspopup="dialog" aria-label="Música" title="Música"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17V5L20 3V15 M9 17a3 3 0 1 1 -3 -3h3 M20 15a3 3 0 1 1 -3 -3h3"/></svg></button>
+      <button id="abrirCarta" aria-label="Abrir carta" aria-haspopup="dialog" aria-controls="carta" title="Abrir carta">
+        <span class="sobre" aria-hidden="true"><span>♥</span></span>
+      </button>
+    </div>
+  </header>
+  <dialog id="carta" aria-labelledby="tituloCarta">
+    <div class="apertura" aria-hidden="true"><i></i><b>♥</b><span></span></div>
+    <div class="jardin" aria-hidden="true">
+      
+      <svg class="ramo izq" viewBox="0 0 166 232"><use href="#ramo"/></svg>
+      <svg class="ramo der" viewBox="0 0 166 232"><use href="#ramo"/></svg>
+      <span style="left:2%;top:31%;--demora:1.28s;--tam:13px">♥</span>
+      <span style="left:97%;top:46%;--demora:1.37s;--tam:20px">♥</span>
+      <span style="left:7%;top:49%;--demora:1.46s;--tam:10px">♥</span>
+      <span style="left:94%;top:67%;--demora:1.55s;--tam:15px">♥</span>
+      <span style="left:34%;top:-4%;--demora:1.64s;--tam:13px">♥</span>
+      <span style="left:71%;top:104%;--demora:1.73s;--tam:20px">♥</span>
+      <span style="left:84%;top:94%;--demora:1.82s;--tam:10px">♥</span>
+      <span style="left:15%;top:8%;--demora:1.91s;--tam:15px">♥</span>
+    </div>
+    <article class="papel">
+      <form method="dialog"><button aria-label="Cerrar carta" autofocus>×</button></form>
+      <div id="papelCarta" tabindex="0" aria-label="Texto de la carta">
+      <div class="filigrana" aria-hidden="true">✧</div>
+      <h2 id="tituloCarta">Para ti</h2>
+      <!-- Puedes editar el mensaje entre estas etiquetas de párrafo. -->
+      <div id="mensajeCarta">
+        <p>Mientras elegía estas fotos, me di cuenta de que mis favoritas son las que salieron un poco movidas de tanto reírnos.</p>
+        <p>Quise guardar esos momentos aquí para que, cuando abras esta galaxia, puedas volver a ellos un ratito.</p>
+        <p>Gracias por ser parte de tantos de mis días favoritos. 💜</p>
+      </div>
+      <div class="firma" aria-hidden="true">♥</div>
+      </div>
+    </article>
+  </dialog>
+
+  <dialog id="reproductor" aria-labelledby="audioTitulo">
+    <form method="dialog"><button aria-label="Cerrar música">×</button></form>
+    <h2 id="audioTitulo">Música de fondo</h2>
+    <div id="disco"></div>
+    <canvas id="ondas" width="320" height="40"></canvas>
+
+    <p id="pista"></p>
+    <input id="tiempo" type="range" value="0" max="1000" aria-label="Posición de la pista">
+    <button id="portada">Elegir portada</button><input hidden id="caratula" type="file" accept="image/*">
+    <div class="botonesAudio">
+      <button id="musica" aria-pressed="false" class="principal">Reproducir</button>
+      <button id="archivoMusica">Elegir audio</button>
+    </div>
+    <label for="volumen">Volumen</label>
+    <input type="range" min="0" max="100" value="35" id="volumen">
+    <div id="aviso" role="status" hidden></div>
+  </dialog>
+  <main id="universo" aria-label="Galaxia interactiva de fotografías">
+    <div id="galaxia"><div class="nucleo" aria-hidden="true"></div></div>
+  </main>
+  <button id="explorar">✧ Explorar</button>
+<button id="secreto" aria-label="Estrella secreta">✦</button>
+<button id="meta" hidden>Planeta final</button>
+<aside class="zoom" aria-label="Controles de la vista">
+    <button id="acercar" aria-label="Acercar" title="Acercar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12H20M12 4V20"/></svg></button>
+    <button id="alejar" aria-label="Alejar" title="Alejar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12H20"/></svg></button>
+    <button id="reiniciar" aria-label="Restaurar vista" title="Restaurar vista"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4V10H10 M4 10A8.5 8.5 0 1 1 5 17"/></svg></button>
+  </aside>
+  <footer class="panel">
+    <div class="estado">
+      <button id="anteriorGrupo" aria-label="Grupo anterior" title="Grupo anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5L8 12 15 19"/></svg></button>
+      <div class="grupo"><span id="contador" aria-live="polite"></span><span id="pagina"></span>
+        <div class="progreso" role="progressbar" aria-label="Progreso de grupos" aria-valuemin="0" aria-valuemax="104" aria-valuenow="0"><span id="avance"></span></div>
+      </div>
+      <button id="siguienteGrupo" aria-label="Más recuerdos" title="Más recuerdos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5L16 12 9 19"/></svg></button>
+    </div>
+    <div class="barra">
+      <button id="pausa" aria-pressed="false">Pausar</button>
+      <button id="presentacion" class="principal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4L20 12 6 20Z"/></svg> Presentación</button>
+      <button id="aleatorio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6H6Q8 6 12 12T18 18H21 M18 15L21 18 18 21 M3 18H6Q8 18 10 15 M14 9Q16 6 18 6H21 M18 3L21 6 18 9"/></svg> Al azar</button>
+    </div>
+    <p class="instrucciones"><span class="pc">Arrastra para girar · Usa la rueda para acercar</span><span class="movil">Desliza para girar · Pellizca para acercar</span></p>
+  </footer>
+  <input id="elegirMusica" type="file" accept="audio/*" hidden>
+  <audio id="audio" loop preload="none"></audio>
+
+  <div id="visor" role="dialog" aria-modal="true" aria-labelledby="tituloNota" aria-hidden="true" hidden>
+    <button id="cerrar" type="button" aria-label="Cerrar fotografía">×</button>
+    <div class="contenido-recuerdo">
+      <div class="marco-grande">
+        <img id="fotoGrande" alt="Fotografía ampliada" hidden>
+        <div id="sinFoto" class="sin-foto" hidden><span>✦</span><p>Fotografía no disponible</p></div>
+      </div>
+      <div class="nota-recuerdo">
+        <span id="numeroFoto" class="numero"></span>
+        <h2 id="tituloNota">Un recuerdo especial</h2>
+        <p id="textoNota"></p>
+        <div class="acciones"><button id="fav">♡ Favorito</button></div>
+        <div class="navegacion-recuerdo">
+          <button id="anteriorFoto" type="button" aria-label="Recuerdo anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5L8 12 15 19"/></svg></button>
+          <button id="togglePresentacion" type="button" aria-pressed="false">Reproducir</button>
+          <button id="siguienteFoto" type="button" aria-label="Recuerdo siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5L16 12 9 19"/></svg></button>
+        </div>
+        <p id="estadoPresentacion" class="estado-presentacion" role="status" hidden></p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

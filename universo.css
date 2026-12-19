@@ -1,0 +1,92 @@
+#intro{position:fixed;inset:0;z-index:50;display:grid;place-items:center;text-align:center;overflow:auto;background:linear-gradient(#09071822,#100d2866),url(cielo.webp) center/cover}
+.bienvenida{padding:32px 12px;position:relative;max-width:96vw;text-shadow:0 4px 28px #09041f}
+.bienvenida h2{font:normal clamp(44px,7.9vw,114px)/.99 Georgia,serif;letter-spacing:-.05em}
+.emblema,.filigrana{color:#ffdeac}
+.emblema{font:46px Georgia;margin-bottom:16px}
+#poema{font:italic clamp(18px,2vw,24px)/1.5 Georgia,serif;max-width:440px;margin:28px auto 20px;min-height:3.2em;text-wrap:balance}
+#entrar{padding:0 28px;min-height:56px;font-size:16px;box-shadow:0 0 42px #ffa99540}
+.bienvenida label{display:flex;align-items:center;justify-content:center;gap:7px;margin:18px auto;font-size:15px}
+input{accent-color:#faced3}
+.saturno,.mundos i{width:min(15vw,200px);aspect-ratio:1;position:absolute;top:17%;right:10%;border-radius:50%;background:radial-gradient(circle at 80% 70%,#0e0c25 12%,#1d1637 44%,#341f47aa 62%,#fcb39255 77%,#ffddaf 81%),repeating-linear-gradient(-17deg,#b6787c,#e1a182 6%,#a06475 9%,#834f78 13%);box-shadow:inset 6px 6px 8px #ffdbbc75,0 0 45px #e6877f38}
+.saturno:after,.mundos i:after{content:"";position:absolute;inset:36% -46%;border-radius:50%;border:5px solid #edc3a991;border-top-color:transparent;transform:rotate(-23deg);box-shadow:0 4px 2px #ffefbf61,0 8px 2px #ecabc04d}
+#viaje{position:fixed;inset:0;pointer-events:none;z-index:55;background:radial-gradient(ellipse,transparent 9%,#bd93ff33 40%,#05051580),repeating-conic-gradient(from 30deg,#fff9 0deg,transparent .22deg 6deg);mask-image:radial-gradient(ellipse,transparent 18%,black 58%);opacity:0}
+#cielo{position:fixed;inset:0;pointer-events:none;z-index:1;overflow:hidden}
+#cielo i{position:absolute;top:5%;right:-10%;width:145px;height:1px;background:linear-gradient(90deg,white,transparent);filter:drop-shadow(0 0 4px white);animation:fugaz 11s linear infinite;opacity:0}
+#cielo i:nth-child(2){right:39%;animation-delay:4s}
+#cielo i:nth-child(3){top:23%;right:18%;animation-delay:7s}
+@keyframes fugaz{0%{transform:rotate(-25deg)}3%{opacity:1}14%,100%{transform:translate(-65vw,30vw) rotate(-25deg);opacity:0}}
+.nucleo{background:radial-gradient(circle,#040312 0 20%,#fff5c8 22%,#ff976b99 25%,#ba69dd33 34%,transparent 65%)}
+.nucleo:after{inset:39% 3%;border:2px solid #ffcb91;border-radius:50%;background:none;transform:rotate(-21deg);box-shadow:0 0 10px #ff865e}
+#explorar,#secreto,#meta{position:fixed;z-index:3;left:2%;top:48%}
+#secreto{top:24%;left:5%;font-size:25px;background:none;border:0;color:var(--oro);text-shadow:0 0 12px gold}
+#meta{top:60%;background:#833e64}
+#atlas,#reproductor{width:min(92vw,595px);max-height:88dvh;padding:36px 28px;text-align:center;background:linear-gradient(145deg,#221e40,#100f23);border:var(--borde);border-radius:24px;overflow:auto;overscroll-behavior:contain}
+#atlas>form:first-child{position:absolute;top:5px;right:6px}
+#atlas h2,#reproductor h2{font:normal clamp(26px,5vw,36px) Georgia;margin:8px auto 15px;color:#ffdec0}
+#atlas p,#contadorTiempo{line-height:1.55;margin:14px 0;font-size:16px;color:#e1daef}
+#atlas .cita{font:italic 22px/1.6 Georgia;color:#fff1d5}
+#atlas button,#reproductor button{font-size:15px}
+#menu{margin-bottom:10px}
+.rejilla,.linea,.jardin4{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
+.rejilla button,.linea button{justify-content:flex-start;text-align:left;border-radius:15px;min-height:55px;padding:8px 13px}
+.rejilla b{font:22px Georgia;color:var(--oro)}
+.linea button{align-items:start;flex-direction:column;gap:3px}
+.linea small{color:var(--oro)}
+.mundos button{flex-direction:column;align-items:center;padding:20px 8px}
+.mundos i{position:relative;inset:auto;width:65px;margin:8px}
+#atlas label,#reproductor label{display:block;text-align:left;margin-top:12px}
+#atlas input,textarea,select{display:block;width:100%;margin:7px 0 16px;padding:12px;background:#0d0c22;border:var(--borde);border-radius:12px;color:white;font:16px system-ui}
+#atlas form button:not(.principal){background:transparent}
+#atlas form{margin-bottom:12px}
+.fila,.acciones,.botonesAudio{display:flex;gap:7px;justify-content:center;flex-wrap:wrap}
+.acciones{justify-content:start}
+
+.pagina{background:#fff2df;color:#39203a;padding:17px;border-radius:6px;transform-origin:left;animation:hoja .48s both;margin-bottom:16px}
+#atlas .pagina p{color:#39203a;font:italic 19px Georgia}
+#ilustra{background:center/contain no-repeat;height:30dvh}
+@keyframes hoja{from{transform:perspective(700px) rotateY(-70deg);opacity:.1}}
+.jardin4{grid-template-columns:repeat(3,1fr)}
+.jardin4 button{padding:0;min-width:0;border-radius:18px;background:linear-gradient(#42325d33,#3c6b5a55)}
+.jardin4 svg{width:100%;height:min(15dvh,128px);stroke:none;fill:initial}
+.jardin4 use{transform:scale(.25);transition:transform .65s}
+.jardin4 .abierta use{transform:scale(1)}
+#atlas .granCorazon,#atlas #caja{font:90px Georgia;color:#ff96b1;border:none;background:transparent;filter:drop-shadow(0 0 16px #ff789477)}
+.petalo{position:absolute;top:0;width:13px;height:21px;border-radius:80% 8%;background:linear-gradient(30deg,#ba326e,#ffcfdb);pointer-events:none;z-index:5}
+.estrellas button{font-size:27px!important;color:#ffe3ad;border:none}
+#iniciales{width:100%;background:url(cielo.webp) center/cover;border-radius:20px}
+#corazonFinal{position:relative;width:min(100%,48vh);aspect-ratio:1;margin:auto}
+#corazonFinal span{position:absolute;width:7%;aspect-ratio:1;transform:translate(-50%,-50%);background:center/cover;border:1px solid #ffd8a6;border-radius:5px;box-shadow:0 0 7px #f973a2}
+#disco{width:min(165px,26vh);aspect-ratio:1;border-radius:50%;margin:15px auto 0;background:radial-gradient(circle,#fbe4b1 3%,#170d2a 4%,transparent 5% 34%,#17132b 35%,#090918 36%),url(cielo.webp) center/cover;box-shadow:0 0 0 3px #534568,0 10px 30px #03031a}
+.gira{animation:girar 12s linear infinite}
+@keyframes girar{to{transform:rotate(360deg)}}
+#reproductor{width:min(410px,94vw)}
+#ondas,#tiempo{width:100%}
+#pista{margin:5px 0}
+#portada{margin:10px 0;font-size:14px}
+#reproductor select{margin-bottom:0}
+#explorar{top:auto;bottom:34px}
+@media(max-width:800px){
+ .saturno{top:8%;right:13%;width:21vw}
+ #explorar{left:7px;bottom:calc(106px + env(safe-area-inset-bottom));padding:0 9px;font-size:13px}
+ #meta{left:auto;right:7px;top:auto;bottom:calc(106px + env(safe-area-inset-bottom));font-size:12px;padding:0 8px}
+ #atlas{padding:35px 13px 18px}
+ .acciones{justify-content:center}
+ #secreto{left:1%;top:19%}
+ .rejilla button{padding:8px;font-size:14px!important;gap:6px}
+ .barra button{font-size:13px}
+}
+@media(max-height:550px) and (orientation:landscape){
+ #explorar{bottom:auto;top:25%;left:3px;font-size:12px;padding:0 6px}
+ #secreto{top:50%}
+ #meta{top:66%;left:0;right:auto;bottom:auto}
+ .bienvenida h2{font-size:40px}.emblema{display:none}#poema{margin:10px auto;font-size:17px}
+ .bienvenida{padding:12px}
+}
+@media(max-width:370px){.zoom{gap:0}.zoom button{min-width:36px}#explorar{padding:0 5px;font-size:12px}#meta{max-width:82px}.bienvenida h2{font-size:40px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.foto:hover,.foto:focus-visible{background-size:cover;background-position:center}
+#explorar,#meta,#secreto{z-index:4}
+body:has(#visor.activo) :is(#explorar,#meta,#secreto){visibility:hidden}
+#atlas>form:first-child button{font-size:25px}
+@media(max-width:760px){#atlas .rejilla button{font-size:14px}#atlas .fila button{padding-inline:12px}#explorar{left:4px}#meta{right:4px;max-width:90px}.acciones button{min-height:40px}}
